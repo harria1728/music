@@ -2,9 +2,10 @@
   "version": 1,
   "songs": [
     { "title": "sample1", "file": "tar1.mp3" },
-    { "title": "sample2", "file": "tar2.mp3" },
+   { "title": "ada dia", "file": "tar2.mp3" },
     { "title": "sample3", "file": "tar3.mp3" },
     { "title": "sample4", "file": "tar4.mp3" },
-    { "title": "asiknya", "file": "tar5.mp3" }
+    { "title": "asiknya", "file": "tar5.mp3" },
+    { "title": "tes lagi aja", "file": "tar6.mp3" }
   ]
 }
