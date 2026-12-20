@@ -1,11 +1,39 @@
 {
   "version": 1,
   "songs": [
-    { "title": "sample1", "file": "tar1.mp3" },
-   { "title": "ada dia", "file": "tar2.mp3" },
-    { "title": "sample3", "file": "tar3.mp3" },
-    { "title": "sample4", "file": "tar4.mp3" },
-    { "title": "asiknya", "file": "tar5.mp3" },
-    { "title": "tes lagi aja", "file": "tar6.mp3" }
+    { "title": "Lelaki kejam","file": "tar5.mp3" },
+ { "title": "Jalan baru","file": "tar1.mp3" },
+ { "title": "Kebakar cemburu","file": "tar2.mp3" },
+ { "title": "Tanggung jawabmu","file": "tar3.mp3" },
+ { "title": "Masih sakit","file": "tar4.mp3" },
+ { "title": "Rebutan anak","file": "tar6.mp3" },
+ { "title": "Aslinya suka","file": "tar7.mp3" },
+ { "title": "Jalan hidup","file": "tar8.mp3" },
+ { "title": "Barang tidak resmi","file": "tar9.mp3" },
+ { "title": "Bukan mantu","file": "tar10.mp3" },
+ { "title": "Bunga rindu","file": "tar11.mp3" },
+ { "title": "Kalah atau menang suka","file": "tar12.mp3" },
+ { "title": "Orang ganteng","file": "tar13.mp3" },
+ { "title": "Karena cinta","file": "tar14.mp3" },
+ { "title": "Duda araban","file": "tar15.mp3" },
+ { "title": "Garisan cinta","file": "tar16.mp3" },
+ { "title": "Ikan pedak paling enak","file": "tar17.mp3" },
+ { "title": "Bandeng lompat","file": "tar18.mp3" },
+ { "title": "Seisi hati","file": "tar19.mp3" },
+ { "title": "Pinggul besar","file": "tar20.mp3" },
+ { "title": "Gudang duit","file": "tar21.mp3" },
+ { "title": "Masih luka","file": "tar22.mp3" },
+ { "title": "Air Putih","file": "tar23.mp3" },
+ { "title": "Orang hitam","file": "tar24.mp3" },
+ { "title": "Lelakinya diambil orang","file": "tar25.mp3" },
+ { "title": "Suka berlarian","file": "tar26.mp3" },
+ { "title": "Arjuna hitam","file": "tar27.mp3" },
+ { "title": "Milik orang lain","file": "tar28.mp3" },
+ { "title": "Terhasut orang lain","file": "tar29.mp3" },
+ { "title": "Saritem","file": "tar30.mp3" },
+ { "title": "Mabuk aja","file": "tar31.mp3" },
+ { "title": "Suka duda","file": "tar32.mp3" }
+ 
+
   ]
 }
