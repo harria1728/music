@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "songs": [
+    { "title": "DJ Black Hole", "file": "dj1.mp3" },
+    { "title": "Dropamine", "file": "dj2.mp3" },
+    { "title": "Melayang", "file": "dj3.mp3" },
+    { "title": "Tangan di atas", "file": "dj4.mp3" } 
+  ]
+}
