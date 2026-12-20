@@ -1,8 +1,8 @@
 {
   "version": 1,
   "songs": [
- { "title": "Lelaki tak peduli","file": "tar5.mp3" },
  { "title": "Jalan baru","file": "tar1.mp3" },
+ { "title": "Lelaki tak peduli","file": "tar5.mp3" },
  { "title": "Kebakar cemburu","file": "tar2.mp3" },
  { "title": "Tanggung jawabmu","file": "tar3.mp3" },
  { "title": "Masih sakit","file": "tar4.mp3" },
@@ -39,7 +39,6 @@
  { "title": "Orang tulus","file": "tar36.mp3" },
  { "title": "Ngajak balik","file": "tar37.mp3" },
  { "title": "Pemuda idaman","file": "tar38.mp3" },
- { "title": "Bingung baliknya","file": "tar39.mp3" },
- { "title": "Minta nambah","file": "tar40.mp3" }
+ { "title": "Bingung baliknya","file": "tar39.mp3" }
   ]
 }
