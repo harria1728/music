@@ -1,11 +1,14 @@
 {
   "version": 1,
   "songs": [
+ { "title": "Masih sakit","file": "tar4.mp3" }, 
+ { "title": "Duda araban","file": "tar15.mp3" },   
+ { "title": "Bandeng lompat","file": "tar18.mp3" },   
+ { "title": "Ikan pedak paling enak","file": "tar17.mp3" },   
  { "title": "Jalan baru","file": "tar1.mp3" },
  { "title": "Lelaki tak peduli","file": "tar5.mp3" },
  { "title": "Kebakar cemburu","file": "tar2.mp3" },
  { "title": "Tanggung jawabmu","file": "tar3.mp3" },
- { "title": "Masih sakit","file": "tar4.mp3" },
  { "title": "Rebutan anak","file": "tar6.mp3" },
  { "title": "Aslinya suka","file": "tar7.mp3" },
  { "title": "Jalan hidup","file": "tar8.mp3" },
@@ -15,10 +18,7 @@
  { "title": "Kalah atau menang suka","file": "tar12.mp3" },
  { "title": "Orang ganteng","file": "tar13.mp3" },
  { "title": "Karena cinta","file": "tar14.mp3" },
- { "title": "Duda araban","file": "tar15.mp3" },
  { "title": "Garisan cinta","file": "tar16.mp3" },
- { "title": "Ikan pedak paling enak","file": "tar17.mp3" },
- { "title": "Bandeng lompat","file": "tar18.mp3" },
  { "title": "Seisi hati","file": "tar19.mp3" },
  { "title": "Pinggul besar","file": "tar20.mp3" },
  { "title": "Gudang duit","file": "tar21.mp3" },
@@ -40,7 +40,7 @@
  { "title": "Ngajak balik","file": "tar37.mp3" },
  { "title": "Pemuda idaman","file": "tar38.mp3" },
  { "title": "Bingung baliknya","file": "tar39.mp3" },
-{ "title": "Hobah","file": "tar40.mp3" },
+ { "title": "Hobah","file": "tar40.mp3" },
  { "title": "Kanggo senok","file": "tar41.mp3" }   
     
   ]
