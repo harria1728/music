@@ -1,6 +1,10 @@
 {
   "version": 1,
   "songs": [
+ { "title": "Dropamine", "file": "dj11.ogg" },
+{ "title": "Melayang", "file": "dj12.ogg" },
+{ "title": "Monaco", "file": "dj13.ogg" },
+{ "title": "Legacy", "file": "dj14.ogg" },   
 { "title": "Always Loving You", "file": "dj1.ogg" },
 { "title": "Concrete Angel", "file": "dj2.ogg" },
 { "title": "Breakbeat Bailar", "file": "dj3.ogg" },
@@ -11,10 +15,6 @@
 { "title": "Falls Reverb", "file": "dj8.ogg" },
 { "title": "Is It You", "file": "dj9.ogg" },
 { "title": "I Dont Believe in Miracle", "file": "dj10.ogg" },
-{ "title": "Dropamine", "file": "dj11.ogg" },
-{ "title": "Melayang", "file": "dj12.ogg" },
-{ "title": "Monaco", "file": "dj13.ogg" },
-{ "title": "Legacy", "file": "dj14.ogg" },
 { "title": "Cartel", "file": "dj15.ogg" },
 { "title": "Be As Dreams", "file": "dj16.ogg" },
 { "title": "Break My Heart", "file": "dj17.ogg" },
