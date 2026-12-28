@@ -1,6 +1,8 @@
 {
   "version": 1,
   "songs": [
+{ "title": "Kebakar Cemburu", "file": "tar54.ogg" },
+{ "title": "Kanggo Senok", "file": "tar50.ogg" },
 { "title": "Arjuna Hitam", "file": "tar1.ogg" },
 { "title": "Barang tidak resmi", "file": "tar2.ogg" },
 { "title": "Bandeng Mencelat", "file": "tar3.ogg" },
@@ -50,10 +52,8 @@
 { "title": "Tua Genit", "file": "tar47.ogg" },
 { "title": "Kangen", "file": "tar48.ogg" },
 { "title": "Jaga Hati", "file": "tar49.ogg" },
-{ "title": "Kanggo Senok", "file": "tar50.ogg" },
 { "title": "Malu Sendiri", "file": "tar51.ogg" },
 { "title": "Dilema Cinta", "file": "tar52.ogg" },
-{ "title": "Tetap Cinta", "file": "tar53.ogg" }
-    
-  ]
+{ "title": "Tetap Cinta", "file": "tar53.ogg" }    
+]
 }
