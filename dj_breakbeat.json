@@ -1,6 +1,7 @@
 {
   "version": 1,
   "songs": [
+ { "title": "Emergency", "file": "dj55.ogg" },     
  { "title": "Dropamine", "file": "dj11.ogg" },
  { "title": "Concrete Angel", "file": "dj2.ogg" },
  { "title": "Breakbeat Bailar", "file": "dj3.ogg" },
@@ -55,7 +56,6 @@
 { "title": "NU Breakbeat", "file": "dj52.ogg" },
 { "title": "Terlalu ST12", "file": "dj53.ogg" },
 { "title": "Berondong Tua", "file": "dj54.ogg" },    
-{ "title": "Emergency", "file": "dj55.ogg" },  
 { "title": "Party 2027", "file": "dj56.ogg" }      
 ]
 }
